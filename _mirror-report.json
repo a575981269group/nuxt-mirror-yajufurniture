@@ -1,0 +1,474 @@
+{
+ "slug": "yajufurniture",
+ "base": "https://www.yajufurniture.com/",
+ "pages": 63,
+ "assets": 1,
+ "bytes": 5126645,
+ "urls": [
+  "/ar/laboratory-storage-cabinets/",
+  "/boutique-vs-chain-hotel-sourcing/",
+  "/certificate-verification-guide/",
+  "/coastal-humidity-hotel-furniture-guide/",
+  "/es/laboratory-storage-cabinets/",
+  "/hotel-pip-renovation-ffe-guide/",
+  "/product/s58-004-c/",
+  "/product/s58-004/",
+  "/product/s58-005/",
+  "/product/s58-006/",
+  "/product/s58-007/",
+  "/product/s58-008/",
+  "/product/s58-009/",
+  "/product/s58-010/",
+  "/product/s58-012/",
+  "/product/s58-013/",
+  "/product/s58-014/",
+  "/product/s58-016/",
+  "/product/s65-001/",
+  "/product/s70-002/",
+  "/product/tlh-5136-1/",
+  "/product/tlh-5136/",
+  "/product/tlh-5173/",
+  "/product/tlh-5175/",
+  "/product/tls-5107/",
+  "/product/tls-5113/",
+  "/product/tls-5172/",
+  "/product/tlw-5129/",
+  "/product/tlz-5106/",
+  "/product/tlz-5108/",
+  "/product/tlz-5110/",
+  "/product/tlz-5117/",
+  "/product/tlz-5118/",
+  "/product/tlz-5121/",
+  "/product/tlz-5126/",
+  "/product/tlz-5127/",
+  "/product/tlz-5133/",
+  "/product/tlz-5135/",
+  "/product/tlz-5151-4/",
+  "/product/tlz-5152-4/",
+  "/product/tlz-5160/",
+  "/product/tlz-5163-2/",
+  "/product/tlz-5171/",
+  "/product/yj-fh04/",
+  "/product/yj-fh05/",
+  "/product/yj-fh06/",
+  "/product/yj-lb02/",
+  "/product/yj-tc01/",
+  "/product/zy-blqpg001/",
+  "/product/zy-h023/",
+  "/product/zy-h029/",
+  "/projects/abu-dhabi-al-reem-island-office-furniture/",
+  "/ru/auditorium-chairs/",
+  "/ru/cinema-chairs/",
+  "/ru/height-adjustable-desks/",
+  "/ru/hotel-furniture/",
+  "/ru/laboratory-furniture/",
+  "/ru/office-acoustic-pods/",
+  "/ru/office-chairs/",
+  "/ru/office-desks/",
+  "/ru/office-furniture/",
+  "/ru/outdoor-furniture/",
+  "/ru/steel-cabinets/"
+ ],
+ "failed": [
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-004-c-1024x702.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-004-c-1024x702.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec88a50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-012-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-012-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec88cd0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-010-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-010-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec88f50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-007-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-007-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec89450>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-006-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-006-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec891d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-009-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-009-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec896d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-014-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-014-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec01090>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/responsive/hero-hotel-guest-room-furniture-1280w.webp",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/responsive/hero-hotel-guest-room-furniture-1280w.webp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec03750>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-005-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-005-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec016d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-008-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-008-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec00e10>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-004-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-004-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec01e50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/responsive/yaju-upholstered-bed-800w.webp",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/responsive/yaju-upholstered-bed-800w.webp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec039d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-016-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-016-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec01950>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s70-002-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s70-002-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec02ad0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s65-001-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s65-001-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec039d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlh-5136-1-1024x688.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlh-5136-1-1024x688.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec01e50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/yaju-20261020-office-page-21-1024x695.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/yaju-20261020-office-page-21-1024x695.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec03110>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlh-5173-1024x684.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlh-5173-1024x684.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec00690>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlh-5175-1024x671.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlh-5175-1024x671.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec887d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tls-5172-1024x942.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tls-5172-1024x942.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8a350>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-tls-5107-cabinet-20261108-213556-1024x654.png",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-tls-5107-cabinet-20261108-213556-1024x654.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec89090>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/yaju-20261020-office-page-28-1024x695.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/yaju-20261020-office-page-28-1024x695.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8b250>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5106-1024x690.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5106-1024x690.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8afd0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/yaju-20261020-office-page-4-1024x695.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/yaju-20261020-office-page-4-1024x695.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec88190>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5110-1024x525.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5110-1024x525.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec03610>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5117-1024x526.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5117-1024x526.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec016d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5118-764x1024.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5118-764x1024.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec01090>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5121-1024x675.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5121-1024x675.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec896d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5126-1024x686.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5126-1024x686.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec88190>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5127-1024x688.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5127-1024x688.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8a210>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5133-887x1024.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5133-887x1024.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8bed0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/yaju-20261020-office-page-16-1024x695.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/yaju-20261020-office-page-16-1024x695.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8b110>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5151-4-757x1024.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5151-4-757x1024.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee011d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5152-4-1024x704.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5152-4-1024x704.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee00f50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5160-1024x483.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5160-1024x483.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee00050>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5163-2-759x1024.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5163-2-759x1024.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee01450>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-yj-fh05-1-687x1024.png",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-yj-fh05-1-687x1024.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec896d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-pathology-cabinet-reference.png",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-pathology-cabinet-reference.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec89a90>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5171-1024x524.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5171-1024x524.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8a5d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-yj-fh06-main-clean-670x1024.png",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-yj-fh06-main-clean-670x1024.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec887d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-yj-tc01-1-1024x537.png",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-yj-tc01-1-1024x537.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8bb10>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/ZY-H023-side.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/ZY-H023-side.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8b250>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/ZY-H029-side.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/ZY-H029-side.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee00cd0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/abu-dhabi-office-project-video-02-poster.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/abu-dhabi-office-project-video-02-poster.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee025d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/abu-dhabi-office-project-video-03-poster.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/abu-dhabi-office-project-video-03-poster.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee02490>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/abu-dhabi-office-project-video-04-poster.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/abu-dhabi-office-project-video-04-poster.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee02710>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-007-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-007-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8bb10>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/responsive/hero-hotel-guest-room-furniture-1280w.webp",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/responsive/hero-hotel-guest-room-furniture-1280w.webp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec88910>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-008-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-008-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee02c10>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-005-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-005-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec896d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/xmlrpc.php?rsd",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /xmlrpc.php?rsd (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec00b90>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-006-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-006-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee02710>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/responsive/yaju-upholstered-bed-800w.webp",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/responsive/yaju-upholstered-bed-800w.webp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec88050>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-004-c-1024x702.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-004-c-1024x702.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec02210>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-010-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-010-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec89e50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-009-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-009-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8b390>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-012-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-012-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec03110>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-004-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-004-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8b750>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-014-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-014-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f050e10>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/yaju-20261020-office-page-21-1024x695.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/yaju-20261020-office-page-21-1024x695.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec00690>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tls-5172-1024x942.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tls-5172-1024x942.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f0502d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/yaju-20261020-office-page-28-1024x695.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/yaju-20261020-office-page-28-1024x695.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f050b90>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-tls-5107-cabinet-20261108-213556-1024x654.png",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-tls-5107-cabinet-20261108-213556-1024x654.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f050910>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlh-5173-1024x684.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlh-5173-1024x684.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec011d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlh-5136-1-1024x688.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlh-5136-1-1024x688.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec02fd0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5106-1024x690.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5106-1024x690.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec034d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-016-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-016-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec03d90>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s65-001-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s65-001-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f051090>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlh-5175-1024x671.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlh-5175-1024x671.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec025d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s70-002-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s70-002-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec03c50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5151-4-757x1024.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5151-4-757x1024.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec89950>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5127-1024x688.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5127-1024x688.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee00a50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5110-1024x525.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5110-1024x525.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee02ad0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5118-764x1024.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5118-764x1024.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee02490>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5117-1024x526.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5117-1024x526.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee02350>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/yaju-20261020-office-page-16-1024x695.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/yaju-20261020-office-page-16-1024x695.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee025d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5160-1024x483.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5160-1024x483.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8b390>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5126-1024x686.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5126-1024x686.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec89e50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5152-4-1024x704.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5152-4-1024x704.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee02c10>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5133-887x1024.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5133-887x1024.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec88690>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/yaju-20261020-office-page-4-1024x695.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/yaju-20261020-office-page-4-1024x695.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8ad50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5121-1024x675.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5121-1024x675.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec88050>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/abu-dhabi-office-project-video-03-poster.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/abu-dhabi-office-project-video-03-poster.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee00a50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5163-2-759x1024.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5163-2-759x1024.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f050690>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-desk-tlz-5171-1024x524.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-desk-tlz-5171-1024x524.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec016d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/abu-dhabi-office-project-video-04-poster.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/abu-dhabi-office-project-video-04-poster.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee02490>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/ZY-H029-side.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/ZY-H029-side.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ee02c10>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-pathology-cabinet-reference.png",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-pathology-cabinet-reference.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec88050>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-yj-tc01-1-1024x537.png",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-yj-tc01-1-1024x537.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8a850>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-yj-fh06-main-clean-670x1024.png",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-yj-fh06-main-clean-670x1024.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec8ad50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-yj-fh05-1-687x1024.png",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-yj-fh05-1-687x1024.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec02210>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/ZY-H023-side.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/ZY-H023-side.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec01310>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/10/abu-dhabi-office-project-video-02-poster.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/abu-dhabi-office-project-video-02-poster.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec896d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-004-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-004-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f061e50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/responsive/hero-hotel-guest-room-furniture-1280w.webp",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/responsive/hero-hotel-guest-room-furniture-1280w.webp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f062fd0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-009-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-009-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946ec02d50>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-s58-012-catalogue-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-s58-012-catalogue-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f063250>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/yaju-standing-desk-s58-010-1024x531.jpg",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/yaju-standing-desk-s58-010-1024x531.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f0620d0>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/wp-content/uploads/2026/11/responsive/yaju-upholstered-bed-800w.webp",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/responsive/yaju-upholstered-bed-800w.webp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f062710>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ],
+  [
+   "https://www.yajufurniture.com/xmlrpc.php?rsd",
+   "HTTPSConnectionPool(host='www.yajufurniture.com', port=443): Max retries exceeded with url: /xmlrpc.php?rsd (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.yajufurniture.com', port=443) at 0x1946f063750>, 'Connection to www.yajufurniture.com timed out. (connect timeout=10)'))"
+  ]
+ ]
+}

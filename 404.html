@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Page not archived</title><meta name="robots" content="noindex">
+<style>html,body{margin:0;height:100%;background:#0b0d10;color:#e8ecf2;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+display:flex;align-items:center;justify-content:center;text-align:center}
+.box{max-width:470px;padding:32px}h1{font-size:19px;font-weight:600;margin:0 0 10px}
+p{color:#8d97a6;font-size:14px;line-height:1.7;margin:0 0 22px}
+a{display:inline-block;color:#0b0d10;background:#5eead4;text-decoration:none;
+padding:10px 18px;border-radius:8px;font-size:14px;font-weight:600}</style></head>
+<body><div class="box"><h1>This page wasn't archived</h1>
+<p>Taking you to the closest available section of the site…</p>
+<a id="back" href="/yajufurniture/">Back to home</a></div>
+<script>
+var P="/yajufurniture/",path=location.pathname,cands=[];
+var m=path.match(/^\/yajufurniture\/([a-z]{2})\//);
+if(m)cands.push(path.replace(/^\/yajufurniture\/[a-z]{2}\//,"/yajufurniture/"));
+var p=path;
+for(var i=0;i<8;i++){
+  var cut=p.replace(/\/[^\/]*\/?$/,"/");
+  if(cut===p)break;
+  p=cut;if(p.indexOf(P)===0)cands.push(p);
+}
+cands.push(P);
+var done=false;
+function tryNext(i){
+  if(done||i>=cands.length){done=true;return;}
+  fetch(cands[i],{method:"HEAD"}).then(function(r){
+    if(r.ok&&!done){done=true;location.replace(cands[i]);}else tryNext(i+1);
+  }).catch(function(){tryNext(i+1);});
+}
+tryNext(0);
+setTimeout(function(){if(!done)location.replace(P);},2500);
+</script></body></html>

@@ -1,0 +1,28 @@
+
+
+/* RTL skip link: prevent offscreen horizontal overflow, retain keyboard access */
+html[dir="rtl"] a.skip:not(:focus){left:0!important;right:auto!important;width:1px!important;height:1px!important;padding:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;}
+
+/* YAJU Outdoor Catalogue 20261129 - scoped presentation only */
+.yaju20 .yaju-outdoor .wp-block-button__link,.yaju20 .yaju-outdoor .wp-block-file__button{background:#103b36;color:#fff;border:1px solid #103b36;border-radius:6px;text-decoration:none;line-height:1.45}
+.yaju20 .yaju-outdoor .wp-block-button__link:hover,.yaju20 .yaju-outdoor .wp-block-file__button:hover{background:#20534b;color:#fff}
+.yaju-outdoor a:focus-visible,.yaju-outdoor summary:focus-visible{outline:3px solid #c7ac6a;outline-offset:4px}
+.yaju-outdoor .outdoor-kicker{color:#5b714e;font-weight:600;font-size:14px;letter-spacing:.04em}
+.yaju-outdoor .wp-block-file{padding:18px 20px;background:#e8eee8;border:1px solid #d6e0d8;border-radius:8px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.yaju-outdoor .outdoor-language{font-size:14px;color:#52635d}
+.yaju-outdoor .outdoor-collection-row{gap:22px;align-items:stretch;margin-bottom:24px}
+.yaju-outdoor .outdoor-collection-row&gt;.wp-block-column{min-width:0}
+.yaju-outdoor .outdoor-card{height:100%;padding:20px;background:#fff;border:1px solid #dce4dd;border-radius:8px;display:flex;flex-direction:column}
+.yaju-outdoor .outdoor-card .wp-block-image{width:100%;height:220px;margin:0 0 18px}
+.yaju-outdoor .outdoor-card .wp-block-image img{width:100%;height:220px;object-fit:contain}
+.yaju-outdoor .outdoor-card h3{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 12px}
+.yaju-outdoor .outdoor-card p{margin:0 0 16px}
+.yaju-outdoor .outdoor-card .wp-block-buttons{margin-top:auto;margin-bottom:12px}
+.yaju-outdoor .wp-block-details{background:#fff;border:1px solid #dce4dd;border-radius:6px;padding:16px 20px;margin:12px 0}
+.yaju-outdoor .wp-block-details summary{cursor:pointer;font-weight:600;line-height:1.55}
+.yaju-outdoor .outdoor-models{columns:3;column-gap:28px;padding-inline-start:20px;margin-top:20px}
+.yaju-outdoor .outdoor-models li{break-inside:avoid;margin-bottom:10px;overflow-wrap:anywhere}
+.yaju-outdoor .outdoor-order-guide{margin-top:36px;padding:26px;background:#e8eee8;border-inline-start:4px solid #c7ac6a;border-radius:6px}
+.yaju-outdoor .outdoor-order-guide h2{margin-top:0}
+@media(max-width:781px){.yaju-outdoor .outdoor-models{columns:1}.yaju-outdoor .outdoor-collection-row{gap:22px}.yaju-outdoor .outdoor-card{height:auto}.yaju-outdoor .outdoor-order-guide{padding:20px}.yaju-outdoor .wp-block-file{padding:16px}}
+

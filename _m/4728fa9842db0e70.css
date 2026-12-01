@@ -1,0 +1,95 @@
+
+    .hdr .yaju-gn, .site-header .yaju-gn {
+        display: block; position: relative; flex: 0 1 auto; min-width: 0; width: auto; order: 0;
+        overflow: visible; color: #0f2c2a; font-size: 14px; font-weight: 600;
+    }
+    .yaju-gn .yaju-gn-links {
+        display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end;
+        gap: 4px clamp(8px, 1.5vw, 24px);
+    }
+    .yaju-gn .yaju-gn-links > a, .yaju-gn summary {
+        display: block; padding: 10px 2px; color: inherit; white-space: nowrap;
+    }
+    .yaju-gn summary { cursor: pointer; list-style: none; }
+    .yaju-gn summary::-webkit-details-marker { display: none; }
+    .yaju-gn summary::after {
+        content: ""; display: inline-block; width: 6px; height: 6px;
+        margin-inline-start: 8px; vertical-align: 3px;
+        border-right: 1.5px solid; border-bottom: 1.5px solid; transform: rotate(45deg);
+    }
+    .yaju-gn details[open] > summary::after { transform: rotate(225deg); vertical-align: 0; }
+    .yaju-gn .yaju-gn-panel {
+        position: absolute; inset-block-start: 100%; right: 0;
+        z-index: 2; width: min(820px, 82vw); padding: 16px; background: #fff;
+        border: 1px solid #dde5e3; border-radius: 8px;
+        box-shadow: 0 12px 28px rgba(15, 44, 42, .15);
+    }
+    .yaju-gn .yaju-gn-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    .yaju-gn .yaju-gn-group p { margin: 0 0 4px; font-size: 14px; font-weight: 700; }
+    .yaju-gn .yaju-gn-group ul { margin: 0; padding: 0; list-style: none; }
+    .yaju-gn .yaju-gn-panel a {
+        display: block; padding: 6px 0; color: #1d5048; font-weight: 500; white-space: normal;
+    }
+    .yaju-gn .yaju-gn-panel .yaju-gn-all {
+        margin-top: 20px; padding: 12px 16px; border-top: 1px solid #dde5e3; font-weight: 700; background: #edf3ef; border-radius: 6px; text-align: center;
+    }
+    .yaju-gn .yaju-gn-links > .yaju-gn-quote {
+        padding: 10px 18px; border-radius: 4px; background: #0f2c2a; color: #fff;
+    }
+    .site-header .yaju-gn .yaju-gn-links > .yaju-gn-quote { background: #c7ac6a; color: #0f2c2a; }
+    .yaju-gn a:hover { text-decoration: underline; }
+    .yaju-gn :focus-visible { outline: 2px solid #256b60; outline-offset: 3px; border-radius: 3px; }
+    .yaju-gn .yaju-gn-toggle { display: none; }
+    .hdr .yaju-gn,.site-header .yaju-gn{display:flex;align-items:center;gap:10px;direction:ltr}
+    .yaju-search{direction:ltr}
+    .yaju-search>summary{display:none}
+    .yaju-search form{display:flex;align-items:center;gap:4px;margin:0}
+    .yaju-search input{width:clamp(110px,15vw,205px);min-height:40px;border:1px solid #bccbc8;border-radius:4px;padding:6px 8px;font:inherit;background:#fff}
+    .yaju-search button,.yaju-gn .yaju-search>summary{min-width:40px;min-height:40px;border:1px solid #bccbc8;border-radius:4px;background:#fff;color:#0f2c2a;font-size:23px;text-align:center;cursor:pointer}
+    @media(min-width:901px){.yaju-gn .yaju-search:not([open])>form{display:flex;content-visibility:visible}.yaju-search::details-content{content-visibility:visible}}
+    @media(max-width:900px){
+      .yaju-gn .yaju-search>summary{display:grid;place-items:center;padding:0}
+      .yaju-gn .yaju-search>summary::after{display:none}
+      .yaju-gn .yaju-search[open]>form{position:absolute;top:100%;left:0;right:0;z-index:4;padding:12px;background:#fff}
+      .yaju-search input{width:100%;min-width:0}
+    }
+
+    @media (max-width: 900px) {
+        .hdr .wrap, .site-header .nav-row { flex-wrap: wrap; column-gap: 8px; }
+        .yaju20 .site-header:has(.yaju-gn-ready) { position: relative; z-index: 10; }
+        .hdr .yaju-gn, .site-header .yaju-gn { flex: 1 0 100%; }
+        .hdr .yaju-gn-ready, .site-header .yaju-gn-ready { position: static; flex: 0 0 auto; }
+        .yaju-gn-ready .yaju-gn-toggle {
+            display: block; min-height: 44px; padding: 8px 12px; color: #0f2c2a;
+            background: #fff; border: 1px solid #bccbc8; border-radius: 4px;
+            font: inherit; cursor: pointer;
+        }
+        .yaju-gn-ready .yaju-gn-links {
+            position: absolute; inset-inline: 0; inset-block-start: 100%;
+            z-index: 2; max-height: 70vh; overflow-y: auto;
+            padding: 12px 20px 18px; background: #fff;
+            border-bottom: 1px solid #dde5e3; box-shadow: 0 12px 24px rgba(15, 44, 42, .12);
+        }
+        .yaju-gn .yaju-gn-links { display: block; text-align: start; }
+        .yaju-gn-ready .yaju-gn-toggle[aria-expanded="false"] + .yaju-gn-links { display: none; }
+        .yaju-gn .yaju-gn-panel {
+            position: static; width: auto; margin-block: 0 10px;
+            background: #f7faf9; box-shadow: none;
+        }
+        .yaju-gn .yaju-gn-groups { grid-template-columns: 1fr; gap: 12px; }
+        .yaju-gn .yaju-gn-links > a, .yaju-gn summary, .yaju-gn .yaju-gn-panel a { padding: 12px 4px; }
+        .yaju-gn .yaju-gn-links > .yaju-gn-quote { width: fit-content; margin-top: 6px; }
+    }
+    .yaju-gn .yaju-search form{gap:0;min-width:0;box-sizing:border-box}
+    .yaju-gn .yaju-search input{box-sizing:border-box;min-height:40px;height:40px;width:clamp(125px,15vw,205px);border:1px solid #cbd8d3;border-inline-end:0;border-radius:22px 0 0 22px;padding:0 10px 0 14px;background:#f6f8f6;color:#0f2c2a;font-size:13px}
+    .yaju-gn .yaju-search button,.yaju-gn .yaju-search>summary{box-sizing:border-box;display:grid;place-items:center;width:42px;min-width:42px;height:40px;min-height:40px;padding:0;border:1px solid #cbd8d3;background:#f6f8f6;color:#0f2c2a}
+    .yaju-gn .yaju-search button{border-inline-start:0;border-radius:0 22px 22px 0}
+    .yaju-gn .yaju-search>summary{display:none}
+    .yaju-search svg{width:18px;height:18px}
+    .yaju-gn .yaju-search button:hover,.yaju-gn .yaju-search>summary:hover{background:#e8f0eb}
+    @media(max-width:900px){
+      .yaju-gn .yaju-search>summary{display:grid;border-radius:50%}
+      .yaju-gn .yaju-search[open]>form{padding:10px 16px}
+      .yaju-gn .yaju-search input{width:100%;flex:1}
+    }
+    

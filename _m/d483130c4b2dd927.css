@@ -1,0 +1,19 @@
+
+.yaju-product-guide{max-width:1120px;margin:auto;font-family:Arial,sans-serif;color:#143432}
+.yaju-product-guide h2{font:600 25px/1.25 Arial,sans-serif!important;margin:0 0 12px!important}
+.yaju-product-guide h3{font:600 18px/1.35 Arial,sans-serif;margin:0 0 10px}
+.yaju-product-guide p,.yaju-product-guide li{font-size:15px;line-height:1.65}
+.yaju-product-guide .product-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.yaju-product-guide .product-card{padding:22px;background:#fff;border:1px solid #dfe5de;border-radius:10px}
+.yaju-product-guide ul{padding-inline-start:18px;margin:8px 0}
+.yaju-product-guide .product-cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:#edf2ec;padding:20px 24px;border-radius:10px}
+.yaju-product-guide .product-cta p{margin:0;flex:1 1 260px}
+.yaju-product-guide details{border-bottom:1px solid #dfe5de;padding:14px 0}
+.yaju-product-guide summary{font-size:15px;font-weight:600;cursor:pointer}
+body:has(.yaju-product-guide) .product-layout{padding-top:28px;padding-bottom:24px;gap:32px}
+body:has(.yaju-product-guide) .product-description{padding-top:0;padding-bottom:28px}
+body:has(.yaju-product-guide) .product-description>.prose{max-width:1120px}
+body:has(.yaju-product-guide) .page-hero{padding-top:30px;padding-bottom:30px}
+body:has(.yaju-product-guide) .page-hero h1{font-size:clamp(28px,3.4vw,44px);line-height:1.15}
+body:has(.yaju-product-guide) .product-photo{object-fit:contain;height:auto;max-height:540px;width:auto;max-width:100%}
+@media(max-width:760px){.yaju-product-guide .product-cards{grid-template-columns:1fr}.yaju-product-guide .product-card{padding:18px}body:has(.yaju-product-guide) .product-layout{gap:20px}}

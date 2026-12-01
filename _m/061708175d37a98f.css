@@ -1,0 +1,25 @@
+
+    .yaju20 .yaju-card-reference{display:grid;justify-items:center;align-content:center;gap:6px;min-height:165px;padding:10px;background:#f8faf7}
+    .yaju20 .yaju-card-reference img{width:auto;max-width:100%;height:auto;max-height:175px;aspect-ratio:auto;object-fit:contain}
+    .yaju20 .yaju-card-reference span{font-size:12px;color:#455752}
+    .yaju20 :is(.range-card,.rel-card):not(:has(img)){align-self:start;min-height:0}
+    .yaju20 .rel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .yaju20 .rel-card{background:#fff;border:1px solid #dfe4dc;border-radius:8px;overflow:hidden}
+    .yaju20 .rel-card>a{display:block;text-decoration:none;color:inherit}
+    .yaju20 .rel-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+    .yaju20 .rel-copy{padding:12px 16px}
+    .yaju20 .range-copy h3.model-card-title{font-family:Georgia,serif;font-weight:normal;line-height:1.16;letter-spacing:-.02em;font-size:25px;margin:14px 0 24px}
+    .yaju20 .rel-copy h3,.yaju20 .rel-copy p{margin:0 0 6px}
+    @media(max-width:760px){.yaju20 .rel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:440px){.yaju20 .rel-grid{grid-template-columns:1fr}}
+    .yaju20 .catalogue-hero{padding-block:clamp(22px,4vw,44px)}
+    .yaju20 .catalogue-hero h1{font-size:clamp(29px,4vw,48px);line-height:1.12;margin-block:8px 0}
+    .yaju20 .catalogue-section{padding-block:clamp(20px,3vw,36px) 44px}
+    .yaju20 .catalogue-start h2{margin-block:0 10px}
+    .yaju20 .catalogue-start .range-grid{margin-block:14px 18px}
+    .yaju20 .catalogue-actions{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-block:14px 22px}
+    .yaju20 .catalogue-guide{border:1px solid #dfe4dc;border-radius:8px;background:#fff;margin-block:18px 0}
+    .yaju20 .catalogue-guide>summary{padding:15px 18px;cursor:pointer;font-weight:700}
+    .yaju20 .catalogue-guide-content{padding:0 clamp(14px,3vw,30px) 20px}
+    .yaju20 .catalogue-guide-content>.prose{max-width:900px;margin-inline:auto}
+    
