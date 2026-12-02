@@ -7,8 +7,9 @@
     return t.value; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
     return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function fill(tpl, map) { return String(tpl || '').replace(/__([A-Z]+)__/g, function (m, k) {
-    return map[k] != null ? map[k] : ''; }); }
+  function fill(tpl, map) { return String(tpl || '')
+    .replace(/\s(srcset|sizes|data-srcset|data-src|data-original|data-lazy-src)="[^"]*"/gi, '')
+    .replace(/__([A-Z]+)__/g, function (m, k) { return map[k] != null ? map[k] : ''; }); }
   function abs(u) { return u && u.indexOf('/') === 0 ? C.origin + u : u; }
 
   function fetchJSON(url) {
