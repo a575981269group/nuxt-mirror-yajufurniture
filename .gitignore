@@ -1,0 +1,8 @@
+.backup/
+assets/products/**/*.jpg
+assets/products/**/*.jpeg
+assets/products/**/*.png
+assets/products/**/*.webp
+assets/products/**/*.avif
+assets/products/**/*.gif
+assets/products/**/*.ico
