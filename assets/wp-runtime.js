@@ -70,6 +70,8 @@
 
   function loadProduct() {
     var titleEl = document.querySelector('[data-wp-title]');
+    /* 列表页没有 slug 参数时不执行详情渲染，避免出现 “Product not found” */
+    if (!/[?&]slug=/.test(location.search) && document.getElementById('wp-catalog')) return;
     if (!titleEl) {
       titleEl = document.createElement('h1'); titleEl.setAttribute('data-wp-title', '');
       var anchor = document.querySelector('[data-wp-desc]');
