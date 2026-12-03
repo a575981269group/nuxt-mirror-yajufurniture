@@ -22,7 +22,9 @@
     grid.innerHTML = '<div style="padding:40px 0;opacity:.6">Loading products…</div>';
     var all = [], page = 1;
     (function next() {
-      fetchJSON(API + '/products?brand=' + encodeURIComponent(C.brand) + '&per_page=100&page=' + page)
+      var qs = '/products?brand=' + encodeURIComponent(C.brand) + '&per_page=100&page=' + page
+        + (C.category ? '&category=' + encodeURIComponent(C.category) : '');
+      fetchJSON(API + qs)
         .then(function (j) {
           all = all.concat(j.items || []);
           if (page < (j.pages || 1)) { page++; next(); return; }
