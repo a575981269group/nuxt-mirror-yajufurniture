@@ -68,10 +68,20 @@
     if (d && p.excerpt) d.setAttribute('content', p.excerpt);
   }
 
+  /* 服务端 rewrite 不改变浏览器地址栏，详情 slug 需从路径解析 */
+  function slugFromPath() {
+    var p = location.pathname.replace(/\/+$/, '');
+    var m = p.match(/\/(?:products|product)\/([^\/]+)$/);
+    if (m) return decodeURIComponent(m[1]);
+    var f = p.match(/\/([^\/]+)\.html$/);
+    if (f && f[1] !== 'product') return decodeURIComponent(f[1]);
+    return '';
+  }
+
   function loadProduct() {
     var titleEl = document.querySelector('[data-wp-title]');
-    /* 列表页没有 slug 参数时不执行详情渲染，避免出现 “Product not found” */
-    if (!/[?&]slug=/.test(location.search) && document.getElementById('wp-catalog')) return;
+    /* 列表页既没有 slug 参数也没有详情路径时不执行详情渲染 */
+    if (!/[?&]slug=/.test(location.search) && !slugFromPath() && document.getElementById('wp-catalog')) return;
     if (!titleEl) {
       titleEl = document.createElement('h1'); titleEl.setAttribute('data-wp-title', '');
       var anchor = document.querySelector('[data-wp-desc]');
@@ -79,7 +89,7 @@
       else document.body.insertBefore(titleEl, document.body.firstChild);
     }
     var q = new URLSearchParams(location.search);
-    var slug = q.get('slug') || C.defaultSlug;
+    var slug = q.get('slug') || slugFromPath() || C.defaultSlug;
     if (!slug) { titleEl.textContent = 'Product not found'; return; }
     fetchJSON(API + '/products/' + encodeURIComponent(slug)).then(function (p) {
       titleEl.textContent = dec(p.title);
