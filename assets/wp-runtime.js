@@ -69,7 +69,13 @@
   }
 
   function loadProduct() {
-    var titleEl = document.querySelector('[data-wp-title]'); if (!titleEl) return;
+    var titleEl = document.querySelector('[data-wp-title]');
+    if (!titleEl) {
+      titleEl = document.createElement('h1'); titleEl.setAttribute('data-wp-title', '');
+      var anchor = document.querySelector('[data-wp-desc]');
+      if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(titleEl, anchor);
+      else document.body.insertBefore(titleEl, document.body.firstChild);
+    }
     var q = new URLSearchParams(location.search);
     var slug = q.get('slug') || C.defaultSlug;
     if (!slug) { titleEl.textContent = 'Product not found'; return; }
@@ -91,10 +97,23 @@
             nodes[i].removeAttribute('data-srcset');
             nodes[i].removeAttribute('srcset');
           }
+          /* 图比页面上多时，克隆最后一个节点补齐，避免只显示一张 */
+          var last = nodes[nodes.length - 1];
+          for (var j = nodes.length; j < imgs.length; j++) {
+            var clone = last.cloneNode(true);
+            clone.setAttribute('src', abs(imgs[j]));
+            clone.removeAttribute('data-src'); clone.removeAttribute('srcset'); clone.removeAttribute('data-srcset');
+            last.parentNode.appendChild(clone);
+          }
         }
       }
       var d = document.querySelector('[data-wp-desc]');
-      if (d) d.innerHTML = (p.content || '') + specTable(p.specs);
+      if (d) {
+        var body = p.content || '';
+        if (!body && p.excerpt) body = '<p>' + esc(p.excerpt) + '</p>';
+        d.innerHTML = body + specTable(p.specs);
+        if (!body && !(p.specs && p.specs.length)) d.style.display = 'none';
+      }
       var c = document.querySelector('[data-wp-crumb]');
       if (c) c.textContent = dec(p.title);
       var crumbCat = document.querySelector('[data-wp-cat]');
