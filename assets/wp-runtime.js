@@ -97,6 +97,22 @@
       var img = p.cover || (p.gallery && p.gallery[0]) || '';
       setMeta(abs(img), p);
 
+      var sp = document.querySelector("[data-wp-specs]");
+      if (sp) {
+        var rows = [];
+        if (p.moq) rows.push(["MOQ", p.moq]);
+        if (p.lead_time) rows.push(["Lead time", p.lead_time]);
+        if (p.model) rows.push(["Model", p.model]);
+        if (p.certs && (p.certs.length || p.certs)) rows.push(["Certifications", [].concat(p.certs).join(" · ")]);
+        if (rows.length) {
+          sp.innerHTML = rows.map(function (r) {
+            return '<div class="cp-spec-item"><span class="cp-spec-label">' + esc(dec(r[0])) +
+              '</span><span class="cp-spec-value">' + esc(dec(r[1])) + '</span></div>';
+          }).join("");
+        } else { sp.style.display = "none"; }
+      }
+      var badge = document.querySelector("[data-wp-model]");
+      if (badge) { if (p.model) { badge.textContent = dec(p.model); badge.style.display = ""; } else { badge.style.display = "none"; } }
       var g = document.querySelector('[data-wp-gallery]');
       /* 模板没有图库容器时自动创建一个，保证每个详情页都有主图/组图 */
       if (!g) {
@@ -116,6 +132,16 @@
       }
       if (g) {
         var imgs = (p.gallery && p.gallery.length ? p.gallery : [img]).filter(Boolean);
+        if (!g.querySelector("img") && imgs.length) {
+          var lim = Math.min(imgs.length, 8);
+          for (var q0 = 0; q0 < lim; q0++) {
+            var e0 = document.createElement("img");
+            e0.setAttribute("src", abs(imgs[q0]));
+            e0.setAttribute("alt", dec(p.title));
+            e0.setAttribute("loading", q0 ? "lazy" : "eager");
+            g.appendChild(e0);
+          }
+        }
         var nodes = g.querySelectorAll('img');
         if (imgs.length && nodes.length) {
           for (var i = 0; i < nodes.length; i++) {
@@ -139,7 +165,7 @@
       if (d) {
         var body = p.content || '';
         if (!body && p.excerpt) body = '<p>' + esc(p.excerpt) + '</p>';
-        d.innerHTML = body + specTable(p.specs);
+        d.innerHTML = body + (document.querySelector('[data-wp-specs]') ? '' : specTable(p.specs));
         if (!body && !(p.specs && p.specs.length)) d.style.display = 'none';
       }
       var c = document.querySelector('[data-wp-crumb]');
