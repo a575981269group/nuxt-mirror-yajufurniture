@@ -86,6 +86,22 @@
       setMeta(abs(img), p);
 
       var g = document.querySelector('[data-wp-gallery]');
+      /* 模板没有图库容器时自动创建一个，保证每个详情页都有主图/组图 */
+      if (!g) {
+        g = document.createElement('div');
+        g.setAttribute('data-wp-gallery', '');
+        g.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:0 0 26px';
+        (titleEl.parentNode || document.body).insertBefore(g, titleEl);
+        var autoImgs = (p.gallery && p.gallery.length ? p.gallery : [img]).filter(Boolean);
+        for (var k = 0; k < autoImgs.length; k++) {
+          var am = document.createElement('img');
+          am.setAttribute('src', abs(autoImgs[k]));
+          am.setAttribute('alt', dec(p.title));
+          am.setAttribute('loading', 'lazy');
+          am.style.cssText = 'width:100%;height:auto;border:1px solid #eee;border-radius:8px;background:#fafafa';
+          g.appendChild(am);
+        }
+      }
       if (g) {
         var imgs = (p.gallery && p.gallery.length ? p.gallery : [img]).filter(Boolean);
         var nodes = g.querySelectorAll('img');
